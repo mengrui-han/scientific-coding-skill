@@ -1,7 +1,4 @@
-# Scientific Coding Skill v2
-
-A research-oriented Coding Agent Skill based on the supplied AGENT.md engineering philosophy.
-
+# Scientific Coding Skill 
 ## Contents
 
 - `SKILL.md`: core instructions and activation conditions.
